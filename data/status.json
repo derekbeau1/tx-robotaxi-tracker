@@ -12,7 +12,7 @@
     "tesla_authorization": "AV8313426653583"
   },
   "source": "https://txmccs.txdmv.gov/automated-vehicles/",
-  "last_attempt": "2026-12-02T19:18:37+00:00",
+  "last_attempt": "2026-12-03T10:26:12+00:00",
   "change_log": [
     {
       "checked_at": "2026-10-27T17:33:28+00:00",
@@ -3523,31 +3523,351 @@
       "removed_vehicles_by_model": {},
       "removed_vehicles_sample": [],
       "removed_vehicles_sample_omitted": 0
+    },
+    {
+      "checked_at": "2026-12-03T10:26:12+00:00",
+      "result": "NEW TESLA ENTRIES",
+      "exit_code": 10,
+      "tesla_counts_after": {
+        "model_y": 734,
+        "cybercab": 1224,
+        "other": 0,
+        "total": 1958,
+        "model_years": {
+          "model_y": {
+            "2026": 734
+          },
+          "cybercab": {
+            "2026": 573,
+            "2027": 651
+          }
+        }
+      },
+      "new_tesla_model_y_or_cybercab": {
+        "count": 117,
+        "by_model": {
+          "2027 Tesla Cybercab": 117
+        }
+      },
+      "new_tesla_model_y_or_cybercab_sample": [
+        {
+          "vin": "5YJAJEEUXVA005366",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEUXVA005318",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEUXVA005254",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEUXVA005206",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEUXVA005190",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEUXVA005173",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEUXVA005139",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU9VA005343",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU9VA005276",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU9VA005231",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU9VA005228",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU8VA005365",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU8VA005317",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU8VA005298",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU8VA005253",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU8VA005205",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU8VA005172",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU8VA005155",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU8VA005138",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU7VA005342",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU7VA005275",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU7VA005230",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU6VA005364",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU6VA005316",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU6VA005297",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU6VA005252",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU6VA005204",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU6VA005154",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU6VA005140",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU6VA005123",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU6VA005106",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU5VA005274",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU4VA005346",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU4VA005296",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU4VA005251",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU4VA005153",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU4VA005122",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU4VA005105",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU3VA005273",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        },
+        {
+          "vin": "5YJAJEEU3VA005189",
+          "year": 2027,
+          "make": "Tesla",
+          "model": "Cybercab",
+          "operator": "Tesla Robotaxi, LLC"
+        }
+      ],
+      "new_tesla_model_y_or_cybercab_sample_omitted": 77,
+      "new_tesla_other_or_unspecified_model": 0,
+      "new_tesla_other_sample": [],
+      "new_companies": [],
+      "new_non_tesla": {
+        "count": 0,
+        "by_operator_model": {}
+      },
+      "removed_vehicles_count": 0,
+      "removed_vehicles_by_model": {},
+      "removed_vehicles_sample": [],
+      "removed_vehicles_sample_omitted": 0
     }
   ],
   "last_attempt_status": "ok",
   "last_error": null,
-  "last_checked": "2026-12-02T19:18:37+00:00",
+  "last_checked": "2026-12-03T10:26:12+00:00",
   "tesla_counts": {
     "model_y": 734,
-    "cybercab": 1107,
+    "cybercab": 1224,
     "other": 0,
-    "total": 1841,
+    "total": 1958,
     "model_years": {
       "model_y": {
         "2026": 734
       },
       "cybercab": {
         "2026": 573,
-        "2027": 534
+        "2027": 651
       }
     }
   },
   "change_since_baseline": {
     "model_y": 227,
-    "cybercab": 644,
+    "cybercab": 761,
     "other": 0,
-    "total": 871
+    "total": 988
   },
   "tesla_operators": [
     {
@@ -3558,14 +3878,14 @@
       "page": "https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles",
       "counts": {
         "model_y": 734,
-        "cybercab": 1107,
+        "cybercab": 1224,
         "other": 0,
-        "total": 1841
+        "total": 1958
       },
       "by_model_year": {
         "2026 Tesla Cybercab": 573,
         "2026 Tesla Model Y": 734,
-        "2027 Tesla Cybercab": 534
+        "2027 Tesla Cybercab": 651
       }
     }
   ],
@@ -3576,10 +3896,10 @@
       "av_auth_number": "AV8313426653583",
       "status": "authorized",
       "authorized_at": "2026-05-14T20:25:27.417266+00:00",
-      "vehicle_count": 1841,
+      "vehicle_count": 1958,
       "tesla": true,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles",
-      "as_of": "2026-12-02T19:18:37+00:00"
+      "as_of": "2026-12-03T10:26:12+00:00"
     },
     {
       "id": "07ebbc43-ae5b-42ca-a712-d9d5ce5b3516",
@@ -3736,5 +4056,5 @@
       "as_of": "2026-12-02T19:14:29+00:00"
     }
   ],
-  "last_result": "no new entries"
+  "last_result": "NEW TESLA ENTRIES"
 }
