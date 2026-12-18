@@ -3,28 +3,7 @@
   "last_error": null,
   "last_failure_at": null,
   "error_alert_sent": false,
-  "pending_tesla_alert": {
-    "alert_id": "tesla-20261218T1118160000-47288dc74869",
-    "title": "New Tesla robotaxi(s) on Texas DMV list: +0 Model Y, +4 Cybercab",
-    "body": "The Texas DMV automated vehicle list has a new Tesla entry.\n\n- **Model Y:** +0\n- **Cybercab:** +4\n- **Other Tesla vehicles:** +0\n- **New Tesla companies:** 0\n- **Tesla total after this check:** 2347 (Model Y 734, Cybercab 1613, other 0)\n- **Change since the Oct 24, 2026 baseline:** Model Y +227, Cybercab +1150, total +1377\n\n### New Model Y and Cybercab vehicles (4)\n\n| VIN | Year | Make | Model | Operator |\n| --- | --- | --- | --- | --- |\n| 5YJAJEEU3VA006147 | 2027 | Tesla | Cybercab | Tesla Robotaxi, LLC |\n| 5YJAJEEU3VA006102 | 2027 | Tesla | Cybercab | Tesla Robotaxi, LLC |\n| 5YJAJEEU3VA006083 | 2027 | Tesla | Cybercab | Tesla Robotaxi, LLC |\n| 5YJAJEEU3VA006052 | 2027 | Tesla | Cybercab | Tesla Robotaxi, LLC |\n\nTesla's vehicle list: https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles\n\nSource: https://txmccs.txdmv.gov/automated-vehicles/\nChecked at: 2026-12-18T11:18:16+00:00\nPrevious snapshot: 2026-12-18T11:16:56+00:00\nWorkflow run: https://github.com/derekbeau1/tx-robotaxi-tracker/actions/runs/50284177454\n\n<!-- alert-id: tesla-20261218T1118160000-47288dc74869 -->\n",
-    "model_y_added": 0,
-    "cybercab_added": 4,
-    "totals": {
-      "model_y": 734,
-      "cybercab": 1613,
-      "other": 0,
-      "total": 2347,
-      "model_years": {
-        "model_y": {
-          "2026": 734
-        },
-        "cybercab": {
-          "2026": 573,
-          "2027": 1040
-        }
-      }
-    }
-  },
+  "pending_tesla_alert": null,
   "pending_error_alert": null,
   "ntfy_sent_alert_id": "tesla-20261218T1118160000-47288dc74869"
 }
