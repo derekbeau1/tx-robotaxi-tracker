@@ -12,7 +12,7 @@
     "tesla_authorization": "AV8313426653583"
   },
   "source": "https://txmccs.txdmv.gov/automated-vehicles/",
-  "last_attempt": "2026-12-18T18:54:23+00:00",
+  "last_attempt": "2026-12-18T18:59:50+00:00",
   "change_log": [
     {
       "checked_at": "2026-10-27T17:33:28+00:00",
@@ -5750,11 +5750,255 @@
       "removed_vehicles_by_model": {},
       "removed_vehicles_sample": [],
       "removed_vehicles_sample_omitted": 0
+    },
+    {
+      "checked_at": "2026-12-18T18:55:45+00:00",
+      "result": "vehicles removed only",
+      "exit_code": 0,
+      "tesla_counts_after": {
+        "model_y": 734,
+        "cybercab": 1613,
+        "other": 0,
+        "total": 2347,
+        "model_years": {
+          "model_y": {
+            "2026": 734
+          },
+          "cybercab": {
+            "2026": 573,
+            "2027": 1040
+          }
+        }
+      },
+      "removed_vehicles_count": 31,
+      "removed_vehicles_by_model": {
+        "None None None": 31
+      },
+      "removed_vehicles_sample": [
+        {
+          "vin": "7Z00XVHX3TC000832",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX3TC000765",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX8TC000826",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHXXTC000746",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX3TC000782",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX3TC000751",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX1TC000747",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX0TC000724",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX1TC000845",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX7TC000834",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX7TC000722",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX2TC000739",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHXXTC000827",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX8TC000860",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX1TC000733",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX2TC000787",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX4TC000726",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX7TC000817",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX9TC000799",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX7TC000767",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX4TC000841",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX7TC000770",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX7TC000753",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX6TC000758",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX2TC000742",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX6TC000842",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX5TC000850",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX5TC000847",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX6TC000825",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX6TC000730",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        },
+        {
+          "vin": "7Z00XVHX9TC000818",
+          "year": null,
+          "make": null,
+          "model": null,
+          "operator": "Zoox, Inc."
+        }
+      ],
+      "removed_vehicles_sample_omitted": 0
     }
   ],
   "last_attempt_status": "ok",
   "last_error": null,
-  "last_checked": "2026-12-18T18:54:23+00:00",
+  "last_checked": "2026-12-18T18:59:50+00:00",
   "tesla_counts": {
     "model_y": 734,
     "cybercab": 1613,
@@ -5806,7 +6050,7 @@
       "vehicle_count": 2347,
       "tesla": true,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:54:23+00:00"
+      "as_of": "2026-12-18T18:59:50+00:00"
     },
     {
       "id": "07ebbc43-ae5b-42ca-a712-d9d5ce5b3516",
@@ -5817,7 +6061,7 @@
       "vehicle_count": 1608,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/07ebbc43-ae5b-42ca-a712-d9d5ce5b3516/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "fd52bbf8-a94f-409e-a821-28dacd4d8bdd",
@@ -5828,7 +6072,7 @@
       "vehicle_count": 344,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/fd52bbf8-a94f-409e-a821-28dacd4d8bdd/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "b5672c35-0996-4364-8ac7-080ea0333d2c",
@@ -5836,10 +6080,10 @@
       "av_auth_number": "AV1112826519229",
       "status": "authorized",
       "authorized_at": "2026-05-08T15:06:34.670523+00:00",
-      "vehicle_count": 204,
+      "vehicle_count": 173,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/b5672c35-0996-4364-8ac7-080ea0333d2c/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "e2ec8d3a-51c0-47fd-8172-49b1ca545ad3",
@@ -5850,7 +6094,7 @@
       "vehicle_count": 91,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/e2ec8d3a-51c0-47fd-8172-49b1ca545ad3/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "c7252bd3-9b9a-4dfe-98e2-db205010f93c",
@@ -5861,7 +6105,7 @@
       "vehicle_count": 64,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/c7252bd3-9b9a-4dfe-98e2-db205010f93c/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "a073be41-e321-4074-9515-01279a9f36d7",
@@ -5872,7 +6116,7 @@
       "vehicle_count": 47,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/a073be41-e321-4074-9515-01279a9f36d7/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "51e635a0-1649-419d-86b4-76a3107e3240",
@@ -5883,7 +6127,7 @@
       "vehicle_count": 36,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/51e635a0-1649-419d-86b4-76a3107e3240/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "fcf5ffd0-e90d-4aa6-9afa-6c002c2cf511",
@@ -5894,7 +6138,7 @@
       "vehicle_count": 32,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/fcf5ffd0-e90d-4aa6-9afa-6c002c2cf511/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "f77bbbc9-8f1f-4272-861f-8bec46cd0587",
@@ -5905,7 +6149,7 @@
       "vehicle_count": 31,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/f77bbbc9-8f1f-4272-861f-8bec46cd0587/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "2fb8d9e8-5add-4c1e-b746-58494b3661d8",
@@ -5916,7 +6160,7 @@
       "vehicle_count": 22,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/2fb8d9e8-5add-4c1e-b746-58494b3661d8/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "43448d49-5ea9-4769-afcb-ffc5ca3f3cbb",
@@ -5927,7 +6171,7 @@
       "vehicle_count": 21,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/43448d49-5ea9-4769-afcb-ffc5ca3f3cbb/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "a984e056-d778-416b-af45-03188239089c",
@@ -5938,7 +6182,7 @@
       "vehicle_count": 14,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/a984e056-d778-416b-af45-03188239089c/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "2f512c5f-7c48-4dec-b978-6b51cb9473e5",
@@ -5949,7 +6193,7 @@
       "vehicle_count": 12,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/2f512c5f-7c48-4dec-b978-6b51cb9473e5/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "625de9a0-ac22-4bdd-80d5-fbe638bcd74f",
@@ -5960,7 +6204,7 @@
       "vehicle_count": 7,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/625de9a0-ac22-4bdd-80d5-fbe638bcd74f/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "f3aa8d19-21c1-4a3f-8a96-229d1c098a00",
@@ -5971,7 +6215,7 @@
       "vehicle_count": 2,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/f3aa8d19-21c1-4a3f-8a96-229d1c098a00/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     },
     {
       "id": "62174eaf-b764-47f0-8c60-46bfbb52983d",
@@ -5982,7 +6226,7 @@
       "vehicle_count": 1,
       "tesla": false,
       "page": "https://txmccs.txdmv.gov/truckstop/companies/62174eaf-b764-47f0-8c60-46bfbb52983d/automated-motor-vehicles",
-      "as_of": "2026-12-18T18:50:17+00:00"
+      "as_of": "2026-12-18T18:55:45+00:00"
     }
   ],
   "last_result": "no new entries"
