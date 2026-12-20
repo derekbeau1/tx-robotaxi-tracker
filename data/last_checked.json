@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-20T19:47:21+00:00",
-  "last_result": "no new entries",
+  "last_checked": "2026-12-20T19:53:50+00:00",
+  "last_result": "new non-Tesla entries only",
   "tesla_counts": {
     "model_y": 734,
     "cybercab": 1712,
@@ -16,6 +16,6 @@
       }
     }
   },
-  "operators_found": 1,
+  "operators_found": 17,
   "source": "https://txmccs.txdmv.gov/automated-vehicles/"
 }
