@@ -1,18 +1,18 @@
 {
-  "last_checked": "2026-12-23T11:38:44+00:00",
-  "last_result": "no new entries",
+  "last_checked": "2026-12-23T12:09:01+00:00",
+  "last_result": "NEW TESLA ENTRIES",
   "tesla_counts": {
     "model_y": 734,
-    "cybercab": 1712,
+    "cybercab": 2128,
     "other": 0,
-    "total": 2446,
+    "total": 2862,
     "model_years": {
       "model_y": {
         "2026": 734
       },
       "cybercab": {
         "2026": 573,
-        "2027": 1139
+        "2027": 1555
       }
     }
   },
