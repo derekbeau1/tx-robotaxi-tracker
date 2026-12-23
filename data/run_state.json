@@ -2,12 +2,8 @@
   "consecutive_failures": 3,
   "last_error": "Fetch failed after 5 tries: https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223: HTTP Error 429: Too Many Requests",
   "last_failure_at": "2026-12-23T22:01:39+00:00",
-  "error_alert_sent": false,
+  "error_alert_sent": true,
   "pending_tesla_alert": null,
-  "pending_error_alert": {
-    "alert_id": "error-20261223T2201390000",
-    "title": "Texas DMV checker failed 3 times in a row",
-    "body": "The Texas DMV checker failed on 3 consecutive runs. A single failure does not open an issue.\n\nA failed fetch leaves the saved vehicle snapshot untouched. It is not treated as a list with no changes.\n\n**Last error**\n\n```\nFetch failed after 5 tries: https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223: HTTP Error 429: Too Many Requests\n```\n\n**Last attempt:** 2026-12-23T22:01:39+00:00\n\nSource: https://txmccs.txdmv.gov/automated-vehicles/\nWorkflow run: https://github.com/derekbeau1/tx-robotaxi-tracker/actions/runs/51447898166\n\n<!-- alert-id: error-20261223T2201390000 -->\n"
-  },
+  "pending_error_alert": null,
   "ntfy_sent_alert_id": "tesla-20261223T1209010000-f0edc1c580a5"
 }
