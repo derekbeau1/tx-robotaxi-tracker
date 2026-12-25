@@ -1,7 +1,7 @@
 {
-  "consecutive_failures": 1,
-  "last_error": "Fetch failed after 5 tries: https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles?limit=100&offset=2800: HTTP Error 429: Too Many Requests",
-  "last_failure_at": "2026-12-25T11:43:44+00:00",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_failure_at": null,
   "error_alert_sent": false,
   "pending_tesla_alert": null,
   "pending_error_alert": null,
